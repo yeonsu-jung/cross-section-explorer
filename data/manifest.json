@@ -1,0 +1,407 @@
+[
+  {
+    "n": 10,
+    "ar": 10,
+    "dataFile": "data_N10_AR10.json"
+  },
+  {
+    "n": 10,
+    "ar": 25,
+    "dataFile": "data_N10_AR25.json"
+  },
+  {
+    "n": 10,
+    "ar": 50,
+    "dataFile": "data_N10_AR50.json"
+  },
+  {
+    "n": 10,
+    "ar": 100,
+    "dataFile": "data_N10_AR100.json"
+  },
+  {
+    "n": 10,
+    "ar": 150,
+    "dataFile": "data_N10_AR150.json"
+  },
+  {
+    "n": 10,
+    "ar": 200,
+    "dataFile": "data_N10_AR200.json"
+  },
+  {
+    "n": 10,
+    "ar": 300,
+    "dataFile": "data_N10_AR300.json"
+  },
+  {
+    "n": 10,
+    "ar": 500,
+    "dataFile": "data_N10_AR500.json"
+  },
+  {
+    "n": 10,
+    "ar": 1000,
+    "dataFile": "data_N10_AR1000.json"
+  },
+  {
+    "n": 15,
+    "ar": 10,
+    "dataFile": "data_N15_AR10.json"
+  },
+  {
+    "n": 15,
+    "ar": 25,
+    "dataFile": "data_N15_AR25.json"
+  },
+  {
+    "n": 15,
+    "ar": 50,
+    "dataFile": "data_N15_AR50.json"
+  },
+  {
+    "n": 15,
+    "ar": 100,
+    "dataFile": "data_N15_AR100.json"
+  },
+  {
+    "n": 15,
+    "ar": 150,
+    "dataFile": "data_N15_AR150.json"
+  },
+  {
+    "n": 15,
+    "ar": 200,
+    "dataFile": "data_N15_AR200.json"
+  },
+  {
+    "n": 15,
+    "ar": 300,
+    "dataFile": "data_N15_AR300.json"
+  },
+  {
+    "n": 15,
+    "ar": 500,
+    "dataFile": "data_N15_AR500.json"
+  },
+  {
+    "n": 15,
+    "ar": 1000,
+    "dataFile": "data_N15_AR1000.json"
+  },
+  {
+    "n": 20,
+    "ar": 10,
+    "dataFile": "data_N20_AR10.json"
+  },
+  {
+    "n": 20,
+    "ar": 25,
+    "dataFile": "data_N20_AR25.json"
+  },
+  {
+    "n": 20,
+    "ar": 50,
+    "dataFile": "data_N20_AR50.json"
+  },
+  {
+    "n": 20,
+    "ar": 100,
+    "dataFile": "data_N20_AR100.json"
+  },
+  {
+    "n": 20,
+    "ar": 150,
+    "dataFile": "data_N20_AR150.json"
+  },
+  {
+    "n": 20,
+    "ar": 200,
+    "dataFile": "data_N20_AR200.json"
+  },
+  {
+    "n": 20,
+    "ar": 300,
+    "dataFile": "data_N20_AR300.json"
+  },
+  {
+    "n": 20,
+    "ar": 500,
+    "dataFile": "data_N20_AR500.json"
+  },
+  {
+    "n": 20,
+    "ar": 1000,
+    "dataFile": "data_N20_AR1000.json"
+  },
+  {
+    "n": 30,
+    "ar": 10,
+    "dataFile": "data_N30_AR10.json"
+  },
+  {
+    "n": 30,
+    "ar": 25,
+    "dataFile": "data_N30_AR25.json"
+  },
+  {
+    "n": 30,
+    "ar": 50,
+    "dataFile": "data_N30_AR50.json"
+  },
+  {
+    "n": 30,
+    "ar": 100,
+    "dataFile": "data_N30_AR100.json"
+  },
+  {
+    "n": 30,
+    "ar": 150,
+    "dataFile": "data_N30_AR150.json"
+  },
+  {
+    "n": 30,
+    "ar": 200,
+    "dataFile": "data_N30_AR200.json"
+  },
+  {
+    "n": 30,
+    "ar": 300,
+    "dataFile": "data_N30_AR300.json"
+  },
+  {
+    "n": 30,
+    "ar": 500,
+    "dataFile": "data_N30_AR500.json"
+  },
+  {
+    "n": 30,
+    "ar": 1000,
+    "dataFile": "data_N30_AR1000.json"
+  },
+  {
+    "n": 50,
+    "ar": 10,
+    "dataFile": "data_N50_AR10.json"
+  },
+  {
+    "n": 50,
+    "ar": 25,
+    "dataFile": "data_N50_AR25.json"
+  },
+  {
+    "n": 50,
+    "ar": 50,
+    "dataFile": "data_N50_AR50.json"
+  },
+  {
+    "n": 50,
+    "ar": 100,
+    "dataFile": "data_N50_AR100.json"
+  },
+  {
+    "n": 50,
+    "ar": 150,
+    "dataFile": "data_N50_AR150.json"
+  },
+  {
+    "n": 50,
+    "ar": 200,
+    "dataFile": "data_N50_AR200.json"
+  },
+  {
+    "n": 50,
+    "ar": 300,
+    "dataFile": "data_N50_AR300.json"
+  },
+  {
+    "n": 50,
+    "ar": 500,
+    "dataFile": "data_N50_AR500.json"
+  },
+  {
+    "n": 50,
+    "ar": 1000,
+    "dataFile": "data_N50_AR1000.json"
+  },
+  {
+    "n": 100,
+    "ar": 10,
+    "dataFile": "data_N100_AR10.json"
+  },
+  {
+    "n": 100,
+    "ar": 25,
+    "dataFile": "data_N100_AR25.json"
+  },
+  {
+    "n": 100,
+    "ar": 50,
+    "dataFile": "data_N100_AR50.json"
+  },
+  {
+    "n": 100,
+    "ar": 100,
+    "dataFile": "data_N100_AR100.json"
+  },
+  {
+    "n": 100,
+    "ar": 150,
+    "dataFile": "data_N100_AR150.json"
+  },
+  {
+    "n": 100,
+    "ar": 200,
+    "dataFile": "data_N100_AR200.json"
+  },
+  {
+    "n": 100,
+    "ar": 300,
+    "dataFile": "data_N100_AR300.json"
+  },
+  {
+    "n": 100,
+    "ar": 500,
+    "dataFile": "data_N100_AR500.json"
+  },
+  {
+    "n": 100,
+    "ar": 1000,
+    "dataFile": "data_N100_AR1000.json"
+  },
+  {
+    "n": 200,
+    "ar": 10,
+    "dataFile": "data_N200_AR10.json"
+  },
+  {
+    "n": 200,
+    "ar": 25,
+    "dataFile": "data_N200_AR25.json"
+  },
+  {
+    "n": 200,
+    "ar": 50,
+    "dataFile": "data_N200_AR50.json"
+  },
+  {
+    "n": 200,
+    "ar": 100,
+    "dataFile": "data_N200_AR100.json"
+  },
+  {
+    "n": 200,
+    "ar": 150,
+    "dataFile": "data_N200_AR150.json"
+  },
+  {
+    "n": 200,
+    "ar": 200,
+    "dataFile": "data_N200_AR200.json"
+  },
+  {
+    "n": 200,
+    "ar": 300,
+    "dataFile": "data_N200_AR300.json"
+  },
+  {
+    "n": 200,
+    "ar": 500,
+    "dataFile": "data_N200_AR500.json"
+  },
+  {
+    "n": 200,
+    "ar": 1000,
+    "dataFile": "data_N200_AR1000.json"
+  },
+  {
+    "n": 500,
+    "ar": 10,
+    "dataFile": "data_N500_AR10.json"
+  },
+  {
+    "n": 500,
+    "ar": 25,
+    "dataFile": "data_N500_AR25.json"
+  },
+  {
+    "n": 500,
+    "ar": 50,
+    "dataFile": "data_N500_AR50.json"
+  },
+  {
+    "n": 500,
+    "ar": 100,
+    "dataFile": "data_N500_AR100.json"
+  },
+  {
+    "n": 500,
+    "ar": 150,
+    "dataFile": "data_N500_AR150.json"
+  },
+  {
+    "n": 500,
+    "ar": 200,
+    "dataFile": "data_N500_AR200.json"
+  },
+  {
+    "n": 500,
+    "ar": 300,
+    "dataFile": "data_N500_AR300.json"
+  },
+  {
+    "n": 500,
+    "ar": 500,
+    "dataFile": "data_N500_AR500.json"
+  },
+  {
+    "n": 500,
+    "ar": 1000,
+    "dataFile": "data_N500_AR1000.json"
+  },
+  {
+    "n": 1000,
+    "ar": 10,
+    "dataFile": "data_N1000_AR10.json"
+  },
+  {
+    "n": 1000,
+    "ar": 25,
+    "dataFile": "data_N1000_AR25.json"
+  },
+  {
+    "n": 1000,
+    "ar": 50,
+    "dataFile": "data_N1000_AR50.json"
+  },
+  {
+    "n": 1000,
+    "ar": 100,
+    "dataFile": "data_N1000_AR100.json"
+  },
+  {
+    "n": 1000,
+    "ar": 150,
+    "dataFile": "data_N1000_AR150.json"
+  },
+  {
+    "n": 1000,
+    "ar": 200,
+    "dataFile": "data_N1000_AR200.json"
+  },
+  {
+    "n": 1000,
+    "ar": 300,
+    "dataFile": "data_N1000_AR300.json"
+  },
+  {
+    "n": 1000,
+    "ar": 500,
+    "dataFile": "data_N1000_AR500.json"
+  },
+  {
+    "n": 1000,
+    "ar": 1000,
+    "dataFile": "data_N1000_AR1000.json"
+  }
+]
